@@ -1,0 +1,19 @@
+{
+  "name": "agentsverify",
+  "displayName": "AgentsVerify",
+  "version": "1.0.0",
+  "description": "Verify email lists before outreach to reduce bounces and keep more valid contacts, including on catch-all domains.",
+  "author": {
+    "name": "Navor Sàrl",
+    "email": "support@agentsverify.dev",
+    "url": "https://agentsverify.dev"
+  },
+  "homepage": "https://agentsverify.dev",
+  "license": "MIT",
+  "keywords": ["email verification", "deliverability", "catch-all", "sales"],
+  "icon": "./icon.png",
+  "documentationUrl": "https://docs.agentsverify.dev/integrations/mcp",
+  "supportUrl": "https://agentsverify.dev/about",
+  "privacyPolicyUrl": "https://agentsverify.dev/privacy",
+  "termsOfServiceUrl": "https://agentsverify.dev/terms"
+}
