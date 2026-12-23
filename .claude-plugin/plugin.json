@@ -1,8 +1,8 @@
 {
   "name": "agentsverify",
   "displayName": "AgentsVerify – Email Verification & Catch-all Validation",
-  "version": "1.0.1",
-  "description": "Email verification and email validation for cold email and outreach: verify emails in bulk, verify email lists before sending and clean email lists to reduce bounces. Catch-all email verification and catch-all validation: get a valid or invalid result on catch-all (catchall) and accept-all domains instead of \"unknown\", so you keep more valid contacts. Start with 500 free email verifications (no credit card), then cheap email verification with a low-cost email verifier.",
+  "version": "1.0.2",
+  "description": "Email verification and email validation for cold email and outreach: verify emails in bulk, verify email lists before sending and clean email lists to reduce bounces. Catch-all email verification and catch-all validation: get a valid or invalid result on catch-all (catchall) and accept-all domains instead of \"unknown\", so you keep more valid contacts. Start with 500 free email verifications (no credit card), then cheap email verification with a low-cost email verifier.\n\nSee how many addresses each of nine email verifiers marked valid on the same list of 2,715 addresses, and compare one-time credit prices. https://agentsverify.dev/leaderboard",
   "author": {
     "name": "Navor Sàrl",
     "email": "support@agentsverify.dev",
